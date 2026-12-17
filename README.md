@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [Majed-allababedi](https://github.com/Majed-allababedi) project's [iphone-recovery](https://github.com/Majed-allababedi/iphone-recovery). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original Waqf GPL 2.0 license is kept unchanged.
+
 # iPhone Recovery
 
 A portable Windows x64 app for iPhones stuck in Recovery mode after an iOS update failed because storage was nearly full. If the update reported [Error 1110](#iphone-update-error-1110), check the restore log to see whether this tool can help.
